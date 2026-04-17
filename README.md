@@ -32,6 +32,13 @@ curl -H "X-API-Key: $AETHAR_API_KEY" "https://eurostat.wageapi.com/api/v1/gdp?co
 | JavaScript | [`javascript/`](javascript/) |
 | curl | [`curl/`](curl/) |
 
+## AI Agent Integrations
+
+| Framework | Directory | Description |
+|-----------|-----------|-------------|
+| LangChain | [`langchain/`](langchain/) | Connect via native MCP support — no wrapper package needed |
+| CrewAI | [`crewai/`](crewai/) | Multi-agent economic analysis crews via MCP |
+
 ## MCP Servers
 
 All 5 APIs are available as MCP servers for Claude, Cursor, and VS Code:
